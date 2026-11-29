@@ -6,7 +6,7 @@
 
 **نسخه فعلی: `1.4.13`**
 
-[دریافت آخرین نسخه](https://github.com/rahrorayaneh/PaniPOS/releases/latest) · [گزارش مشکل](https://github.com/rahrorayaneh/PaniPOS/issues)
+[دریافت آخرین نسخه](https://github.com/rahrorayaneh/PaniPOS/releases/download/v1.4.13/PaniPOS-v1.4.13.exe) · [گزارش مشکل](https://github.com/rahrorayaneh/PaniPOS/issues)
 
 </div>
 
