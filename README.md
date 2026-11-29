@@ -4,7 +4,7 @@
 
 ### همراه سبک و کاربردی شما برای کار با کارتخوان
 
-**نسخه فعلی: `1.4.10`**
+**نسخه فعلی: `1.4.13`**
 
 [دریافت آخرین نسخه](https://github.com/rahrorayaneh/PaniPOS/releases/latest) · [گزارش مشکل](https://github.com/rahrorayaneh/PaniPOS/issues)
 
