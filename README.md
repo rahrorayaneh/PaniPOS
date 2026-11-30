@@ -4,9 +4,9 @@
 
 ### همراه سبک و کاربردی شما برای کار با کارتخوان
 
-**نسخه فعلی: `1.4.13`**
+**نسخه فعلی: `1.4.15`**
 
-[دریافت آخرین نسخه](https://github.com/rahrorayaneh/PaniPOS/releases/download/v1.4.13/PaniPOS-v1.4.13.exe) · [گزارش مشکل](https://github.com/rahrorayaneh/PaniPOS/issues)
+[دریافت آخرین نسخه](https://github.com/rahrorayaneh/PaniPOS/releases/download/v1.4.15/PaniPOS-v1.4.15.exe) · [گزارش مشکل](https://github.com/rahrorayaneh/PaniPOS/issues)
 
 </div>
 
@@ -30,7 +30,7 @@
 | مشخصه | مقدار |
 |---|---|
 | نام محصول | پانی پوز (PaniPOS) |
-| نسخه | `1.4.13` |
+| نسخه | `1.4.15` |
 | سیستم‌عامل | Windows |
 | معماری | x64 |
 | نوع انتشار | نصب‌کننده مستقل |
